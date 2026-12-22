@@ -16,7 +16,7 @@ Gosto de criar para a web e de cuidar do que faz um projeto dar certo: documenta
 
 - 📚 **Estudo:** Engenharia de Software no **IFAM** e técnico em Inteligência Artificial no **IFNMG**
 - 🔎 **Pesquiso:** inclusão digital, desenvolvimento web e requisitos de software
-- 🌱 **Aprendendo agora:** desenvolvimento web, Python para dados e **SDD** (*Spec-Driven Development*, desenvolvimento guiado por especificação)
+- 🌱 **Aprendendo agora:** Python para dados e **SDD** (*Spec-Driven Development*, desenvolvimento guiado por especificação)
 
 Por aqui, vou publicando o que construo e aprendo pelo caminho.
 
@@ -31,8 +31,6 @@ Por aqui, vou publicando o que construo e aprendo pelo caminho.
 **Gestão de projetos:** Scrum, Kanban e requisitos
 
 ## Pesquisa
-
-Pesquiso acessibilidade, inclusão digital e requisitos de software.
 
 - [Yēgatu: Uma Abordagem Pedagógico-Computacional para Aprendizagem Autônoma do Nheengatu](https://sol.sbc.org.br/index.php/sbie/article/view/45775)
 - [Desenvolvendo a Presença Digital no Ensino Técnico: Um Relato de Experiência com o Uso do LinkedIn como Ferramenta de Formação Profissional](https://periodicos.univali.br/index.php/acotb/article/view/22264)
