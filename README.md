@@ -10,6 +10,16 @@
   <a href="mailto:correagiuliana30@gmail.com"><img src="https://img.shields.io/badge/E--mail-C4B5FD?style=for-the-badge&logo=gmail&logoColor=2E1065" alt="E-mail"></a>
 </p>
 
+## Sobre mim
+
+Gosto de criar para a web e de cuidar do que faz um projeto dar certo: documentação, testes e organização.
+
+- 📚 **Estudo:** Engenharia de Software no **IFAM** e técnico em Inteligência Artificial no **IFNMG**
+- 🔎 **Pesquisei:** audiodescrição e acessibilidade no **PIBIC/CNPq**, trabalho que virou o site Ver com audiodescrição
+- 🌱 **Aprendendo agora:** desenvolvimento web, Python para dados e **SDD** (*Spec-Driven Development*, desenvolvimento guiado por especificação)
+
+Por aqui, vou publicando o que construo e aprendo pelo caminho.
+
 ## Tecnologias
 
 **Front-end:** <img align="absmiddle" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"> <img align="absmiddle" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"> <img align="absmiddle" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"> <img align="absmiddle" src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap">
