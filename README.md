@@ -15,7 +15,7 @@
 Gosto de criar para a web e de cuidar do que faz um projeto dar certo: documentação, testes e organização.
 
 - 📚 **Estudo:** Engenharia de Software no **IFAM** e técnico em Inteligência Artificial no **IFNMG**
-- 🔎 **Pesquisei:** audiodescrição e acessibilidade no **PIBIC/CNPq**, trabalho que virou o site Ver com audiodescrição
+- 🔎 **Pesquiso:** inclusão digital, desenvolvimento web e requisitos de software
 - 🌱 **Aprendendo agora:** desenvolvimento web, Python para dados e **SDD** (*Spec-Driven Development*, desenvolvimento guiado por especificação)
 
 Por aqui, vou publicando o que construo e aprendo pelo caminho.
