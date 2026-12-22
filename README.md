@@ -30,6 +30,15 @@ Por aqui, vou publicando o que construo e aprendo pelo caminho.
 
 **Gestão de projetos:** Scrum, Kanban e requisitos
 
+## Pesquisa
+
+Pesquiso acessibilidade, inclusão digital e requisitos de software.
+
+- [Desenvolvendo a Presença Digital no Ensino Técnico: Um Relato de Experiência com o Uso do LinkedIn como Ferramenta de Formação Profissional](https://periodicos.univali.br/index.php/acotb/article/view/22264)
+- [Tecendo Conexões na Amazônia: Formação Profissional e Competências Digitais com o LinkedIn](https://zenodo.org/records/18090505)
+- [Do Rio à Rede: Metodologias Ativas e Cultura Digital na Formação de Mulheres Indígenas Empreendedoras](https://zenodo.org/records/18080131)
+- SentinelPIM: Design and Evaluation of a Web Application for Physical Access Control in Industrial IoT *(IEEE IoTaIS 2026, em breve)*
+
 ## Projetos
 
 - **[Ver com audiodescrição](https://github.com/giulianacorrea/ver-com-audiodescricao):** site sobre audiodescrição, resultado da minha pesquisa PIBIC/CNPq. Feito no Nicepage.
