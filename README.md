@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Estudante de Engenharia de Software</strong><br>
-  web acessível, dados e gestão de projetos
+  desenvolvimento web, dados e gestão de projetos
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 
 ## Tecnologias
 
-**Front-end:** <img align="absmiddle" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"> <img align="absmiddle" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img align="absmiddle" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img align="absmiddle" src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
+**Front-end:** <img align="absmiddle" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"> <img align="absmiddle" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"> <img align="absmiddle" src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"> <img align="absmiddle" src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap">
 
-**Back-end:** <img align="absmiddle" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img align="absmiddle" src="https://img.shields.io/badge/Flask-3B7A80?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img align="absmiddle" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img align="absmiddle" src="https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQL"> <img align="absmiddle" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+**Back-end:** <img align="absmiddle" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"> <img align="absmiddle" src="https://img.shields.io/badge/Flask-3B7A80?style=flat&logo=flask&logoColor=white" alt="Flask"> <img align="absmiddle" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"> <img align="absmiddle" src="https://img.shields.io/badge/SQL-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQL"> <img align="absmiddle" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
 
-**Dados e IA:** `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Scikit-learn` · `OpenCV`
+**Dados e IA:** <img align="absmiddle" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"> <img align="absmiddle" src="https://img.shields.io/badge/NumPy-2E7EB3?style=flat&logo=numpy&logoColor=white" alt="NumPy"> <img align="absmiddle" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white" alt="Matplotlib"> <img align="absmiddle" src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logoColor=white" alt="Seaborn"> <img align="absmiddle" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=black" alt="Scikit-learn"> <img align="absmiddle" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV">
 
-**Gestão de projetos:** `Scrum` · `Kanban` · `Requisitos`
+**Gestão de projetos:** Scrum, Kanban e requisitos
 
 ## Projetos
 
