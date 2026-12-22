@@ -40,6 +40,6 @@ Por aqui, vou publicando o que construo e aprendo pelo caminho.
 
 ## Projetos
 
-- **[Ver com audiodescrição](https://github.com/giulianacorrea/ver-com-audiodescricao):** site sobre audiodescrição, resultado da minha pesquisa PIBIC/CNPq. Feito no Nicepage.
+- **[Ver com audiodescrição](https://github.com/giulianacorrea/ver-com-audiodescricao):** site sobre audiodescrição, resultado da minha pesquisa PIBIC/CNPq. [Ver o site](https://ver-com-audiodescricao.vercel.app).
 - **[Checklist do Sim](https://github.com/giulianacorrea/wedding-vendors-checklist):** organizador de casamento feito em grupo. Atuei em documentação, testes e acessibilidade.
 - **[Sobre-Dengue](https://github.com/giulianacorrea/Sobre-Dengue):** site informativo sobre a dengue, feito na disciplina de Programação Web do curso técnico.
