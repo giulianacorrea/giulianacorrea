@@ -16,7 +16,7 @@
 
 **Back-end:** <img align="absmiddle" src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"> <img align="absmiddle" src="https://img.shields.io/badge/Flask-3B7A80?style=flat&logo=flask&logoColor=white" alt="Flask"> <img align="absmiddle" src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI"> <img align="absmiddle" src="https://img.shields.io/badge/SQL-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQL"> <img align="absmiddle" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
 
-**Dados e IA:** <img align="absmiddle" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"> <img align="absmiddle" src="https://img.shields.io/badge/NumPy-2E7EB3?style=flat&logo=numpy&logoColor=white" alt="NumPy"> <img align="absmiddle" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white" alt="Matplotlib"> <img align="absmiddle" src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logoColor=white" alt="Seaborn"> <img align="absmiddle" src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=black" alt="Scikit-learn"> <img align="absmiddle" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV">
+**Dados:** <img align="absmiddle" src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"> <img align="absmiddle" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white" alt="Matplotlib">
 
 **Gestão de projetos:** Scrum, Kanban e requisitos
 
