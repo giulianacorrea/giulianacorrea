@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Estudante de Engenharia de Software</strong><br>
-  desenvolvimento web, dados e gestão de projetos
+  desenvolvimento web e gestão de projetos
 </p>
 
 <p align="center">
